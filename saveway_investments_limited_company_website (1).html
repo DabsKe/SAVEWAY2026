@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saveway Investments Limited</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { color: #333; line-height: 1.6; }
+    header { position: fixed; top: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); padding: 15px 40px; z-index: 1000; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav h1 { color: #fff; font-size: 1.4rem; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+    nav ul li a:hover { color: #4da3ff; }
+
+    section { padding: 100px 60px; }
+
+    /* Home */
+    #home {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1616432043562-3671c3f4c3d4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      align-items: center;
+    }
+    .home-content { max-width: 650px; }
+    .home-content h2 { font-size: 3rem; margin-bottom: 20px; }
+    .home-content p { font-size: 1.1rem; margin-bottom: 30px; }
+    .btn { display: inline-block; background: #4da3ff; color: #fff; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 600; }
+    .btn:hover { background: #2c82d6; }
+
+    /* Services */
+    #services { background: #f5f8fc; }
+    #services h2 { text-align: center; margin-bottom: 40px; font-size: 2.2rem; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .service-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+    .service-card h3 { margin-bottom: 15px; color: #0a3d91; }
+    .service-card ul { padding-left: 20px; }
+
+    /* Mission & Vision */
+    #about { background: #fff; }
+    .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .about-box { background: #f0f6ff; padding: 30px; border-radius: 14px; }
+    .about-box h3 { margin-bottom: 15px; color: #0a3d91; }
+
+    /* Contact */
+    #contact { background: #0a3d91; color: #fff; }
+    #contact h2 { text-align: center; margin-bottom: 30px; }
+    .contact-info { max-width: 600px; margin: auto; text-align: center; font-size: 1.1rem; }
+    .contact-info p { margin-bottom: 15px; }
+
+    footer { background: #052a66; color: #fff; text-align: center; padding: 15px; font-size: 0.9rem; }
+
+    @media (max-width: 768px) {
+      .home-content h2 { font-size: 2.2rem; }
+      section { padding: 90px 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Saveway Investments Ltd</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home">
+  <div class="home-content">
+    <h2>Reliable Transport & Logistics Solutions</h2>
+    <p>Saveway Investments Limited delivers professional trucking and logistics services designed to keep your cargo moving safely, efficiently, and on time across East Africa.</p>
+    <a href="#services" class="btn">Our Services</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Transport & Trucking Services</h3>
+      <ul>
+        <li>General cargo transportation</li>
+        <li>Containerized cargo delivery (20ft & 40ft)</li>
+        <li>Bulk cargo & construction material haulage</li>
+        <li>Refrigerated / temperature-controlled transport (future)</li>
+        <li>Hazardous cargo transport (specialized compliance)</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <h3>Logistics Services</h3>
+      <ul>
+        <li>Freight coordination</li>
+        <li>Route planning & scheduling</li>
+        <li>Warehousing & distribution support</li>
+        <li>Customs clearing facilitation (partners)</li>
+        <li>Last-mile delivery solutions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-grid">
+    <div class="about-box">
+      <h3>Our Mission</h3>
+      <p>To become a trusted logistics partner delivering efficient, safe, and reliable transport solutions across East Africa.</p>
+    </div>
+    <div class="about-box">
+      <h3>Our Vision</h3>
+      <p>To enhance trade and supply chain efficiency by providing professional trucking, logistics, and commission services committed to reliability, transparency, and customer satisfaction.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-info">
+    <p><strong>Email:</strong> savewaylimited@gmail.com</p>
+    <p><strong>Phone:</strong> +254 748 019 186</p>
+    <p>We are ready to move your business forward.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Saveway Investments Limited. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
